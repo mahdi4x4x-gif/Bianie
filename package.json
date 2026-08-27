@@ -1,0 +1,16 @@
+{
+  "name": "telegram-statement-bot",
+  "version": "1.0.0",
+  "description": "Telegram statement publishing bot, ready for Railway",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "grammy": "^1.46.0",
+    "pg": "^8.23.0"
+  }
+}
